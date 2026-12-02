@@ -12,3 +12,5 @@ int main(){
     }
     return 0;
 }
+// we can use else instead of second if statement to make the code more efficient.
+
